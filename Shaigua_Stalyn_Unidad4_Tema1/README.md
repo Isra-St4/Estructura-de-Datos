@@ -2,7 +2,7 @@
 
 Sistema en Python que modela, mediante un grafo no dirigido y ponderado,
 la red de rutas aereas de EcoVuelo en la region Sierra Centro de
-Ecuador (provincia de Chimborazo).
+Ecuador provincia de Chimborazo.
 
 ## Requisitos
 
